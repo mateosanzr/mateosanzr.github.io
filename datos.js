@@ -938,7 +938,7 @@ window.DATOS={
     "media/10-catalepsi/08.jpg": "media/10-catalepsi/clip-08.mp4"
    },
    "galeria": "",
-   "video": null,
+   "video": "media/10-catalepsi/bucle.mp4",
    "extras": [],
    "alfa": false,
    "portada": true,
