@@ -1,9 +1,9 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><script>document.documentElement.classList.add("ix")</script><script>if(location.protocol==="http:"&&location.hostname!=="localhost")location.replace("https:"+location.href.slice(5))</script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>mateo sanz román</title>
-<meta name="description" content="Mateo Sanz Román, fotógrafo y artista visual en Barcelona. Dirección, dirección de fotografía, fotografía, instalaciones y live a/v.">
+<meta name="description" content="Mateo Sanz Román, artista visual en Barcelona. Dirección, dirección de fotografía, fotografía, instalaciones de luz y directos audiovisuales.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://mateosanzr.com/">
 <meta property="og:title" content="mateo sanz román">
-<meta property="og:description" content="Fotógrafo y artista visual. Dirección, dirección de fotografía, instalaciones y live a/v. Barcelona.">
+<meta property="og:description" content="Artista visual. Dirección, dirección de fotografía, fotografía, instalaciones y directos audiovisuales. Barcelona.">
 <meta property="og:image" content="https://mateosanzr.com/media/03-nuria-roman/01.jpg"><meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml"><meta name="theme-color" content="#efeee9">
@@ -1079,10 +1079,40 @@ html.ix .fil button sup{font-size:inherit!important;letter-spacing:inherit}
 .esc svg{filter:blur(.4px)}
 .esc .ic.on svg,.esc .it.on svg{filter:invert(1) blur(.4px)}
 .esc .win,.esc .mb,.esc .menu{box-shadow:0 0 1.2px var(--tinta)}
+/* ===== revisión dic 2026 ===== */
+.h1l{font:inherit;margin:0;display:inline}
+.quien{display:none}
+/* créditos: el rol largo baja de línea en vez de pisar el nombre */
+.fx .xrs>li>.xn>span,.pj.fx .xrs>li>.xn>span{white-space:normal!important;overflow-wrap:break-word}
+@media(max-width:820px){.fx .xrs>li>.xn>span{white-space:normal!important}.pj.fx .xrs>li{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)!important}.fx .xrs>li>.xn>span{max-width:calc(100% - 14px)}}
+/* índice: títulos enteros, nunca cortados con puntos suspensivos */
+html.ix #idx .row .t,html.ix #mMenuL .row .t{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+html.ix #idx .row .l,html.ix #mMenuL .row .l{align-items:baseline}
+@media(min-width:821px) and (max-width:1280px){html.ix .fil{gap:0 1.6ch!important}html.ix #idx .row .a{padding-left:calc(var(--ci,0)*1ch)!important}}
+/* sin mayúsculas fuera de la ficha técnica */
+html.ix .cab,html.ix .cab a,html.ix .cab .g,html.ix .mbar,html.ix .mbar a,#mMenuL .mmc,html.ix #mMenuL,html.ix #mMenuL .mmc,html.ix #mMenuL .mcto,html.ix #mMenuL .mcto button,#fotos .fr figcaption,.piem .pm-m,.piem .pm-t,.piem .pm-ix,.hoy,.rt0,.sigue .sgh{text-transform:none!important;letter-spacing:.01em!important}
+/* letra mínima legible */
+.hoy,.rt0,.sigue .sgh{font-size:10.5px!important}
+.fig{font-size:10.5px}
+@media(max-width:820px){
+ .piem .pm-m,.piem .pm-t,.piem .pm-ix,#fotos .fr figcaption,#fotos .fr figcaption .tt{font-size:12px!important}
+ .fx{font-size:11px}
+ html.ix #mMenuL .mcto{font-size:12px!important}
+ /* botones y enlaces cómodos para el dedo (44 px de zona táctil sin cambiar el dibujo) */
+ .mbar button,#mMenuL .mmc button{min-width:44px!important;min-height:44px!important;margin:-11px -8px}
+ .mbar span{gap:4px!important}
+ html.ix .fil button{padding:12px 0!important}
+ .fx a,#pj a,#info a,html.ix #mMenuL .mcto button,html.ix #mMenuL .mcto a{display:inline-block;padding:8px 0;margin:-8px 0}
+ #mHome{display:inline-block;padding:10px 0;margin:-10px 0}
+ /* quién es, nada más entrar */
+ body:not(.enpj) .quien{display:block;order:0;margin:-2px 0 4px;font:400 12px/1.5 var(--mono);color:var(--gris)}
+ /* nombre del encabezado: menos desenfoque, que no engorde */
+ .mbar,.mbar *{text-shadow:0 0 .5px currentColor,0 .2px 1.2px var(--sangra)!important}
+}
 </style><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&family=VT323&display=swap" rel="stylesheet"></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="imprenta" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale=".9" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="1" seed="3" result="p"/><feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.72" result="poro"/><feComposite in="d" in2="poro" operator="in"/></filter></svg>
 <div id="cur" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="mbar"><a href="#" id="mHome" class="logo">mateo sanz román</a><span><button id="mVolver" hidden title="volver" aria-label="volver"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M12 7H2.5M6.5 3 2.5 7l4 4" stroke="currentColor" fill="none"/></svg></button><button id="mInfo" class="tx">cv</button><button id="mMenu" title="proyectos" aria-label="proyectos"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M1.5 3.5h11M1.5 7h11M1.5 10.5h11" stroke="currentColor" fill="none"/></svg></button><button id="mSala" title="sala" aria-label="sala"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor"/><path d="M7 1.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg></button></span></div>
-<div class="cab k1"><a href="#" id="home" class="logo">mateo sanz román</a><span class="g"></span></div>
+<p class="quien">artista visual · dirección, fotografía, instalación</p><div class="cab k1"><h1 class="h1l"><a href="#" id="home" class="logo">mateo sanz román</a></h1><span class="g"></span></div>
 <div class="cab k2"><span id="now"></span><span class="der2"><a id="ver" target="_blank" rel="noopener"></a><button id="bCerrarHz" class="tx sg" title="cerrar" aria-label="cerrar">×</button><button id="bSala" title="sala" aria-label="sala"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor"/><path d="M7 1.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg></button></span></div>
 <div class="cab k3"><span class="g" id="hT">info</span><span class="der2" id="hInfo"><button id="bTodo" title="desplegar todo" aria-label="desplegar todo"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M2 7h10" stroke="currentColor" fill="none"/></svg></button><button id="bCV" class="tx">cv</button></span><span class="der2" id="hPj" hidden><button id="bVolver" title="volver a info" aria-label="volver a info"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M12 7H2.5M6.5 3 2.5 7l4 4" stroke="currentColor" fill="none"/></svg></button></span></div>
 <div class="zona k1"><nav class="fil" id="fil"></nav><div id="idx"></div></div>
@@ -1170,7 +1200,7 @@ function lineasHTML(t,f,cls){return '<div class="lin'+(cls?' '+cls:'')+'"><div c
 /* texto de info: se edita aquí. Cada línea de VERSO lleva su sangría (en columnas de 12). */
 var INFOTXT={
  texto:[
-  'Mateo Sanz Román es director de fotografía y artista visual. Rueda cortometrajes, videoclips y publicidad, y crea instalaciones de luz, directos audiovisuales y piezas interactivas.']};
+  'Mateo Sanz Román es artista visual. Dirige y hace la fotografía de cortometrajes, videoclips y publicidad, y crea instalaciones de luz, directos audiovisuales y piezas interactivas.']};
 function infoYo(){var e=esc0,T=INFOTXT;
  var h='<div class="yo fx ix2">'+T.texto.map(function(p,k){return '<p class="tp'+(k?'':' t0')+'">'+e(p)+'</p>'}).join('');
  var c=[];if(S.correo)c.push(['correo',['<a href="mailto:'+e(S.correo)+'">'+e(S.correo)+'</a>']]);
@@ -1364,12 +1394,19 @@ function ficha(i){var p=P[i];document.body.classList.remove('ancho');document.bo
  pjEl.innerHTML='<div class="pj fx"><h2 class="pjt">'+num(i)+'  '+p.t+'</h2>'+fxHTML(i,esc,DESC[i]||p.d,credPares(CRED[i]),false)+'</div>';
  info.hidden=true;pjEl.hidden=false;pjEl.scrollTop=0;document.body.classList.toggle('arch',p.gr.length>0);encajaCollage();edita(i);
  if(MOV.matches){if(!document.body.classList.contains('enpj'))yLista=window.scrollY;document.body.classList.add('enpj');document.getElementById('mVolver').hidden=false;document.getElementById('mInfo').hidden=true;window.scrollTo(0,0)}
- rows.forEach(function(r,k){r.classList.toggle('ab-pj',k===i)})}
-function volver(){document.body.classList.remove('pjab');document.body.classList.remove('patria');document.body.classList.remove('ancho');document.body.classList.remove('arch');document.body.classList.remove('ed');document.body.classList.remove('hz');var era=document.body.classList.contains('enpj');document.body.classList.remove('enpj');document.getElementById('mVolver').hidden=true;document.getElementById('mInfo').hidden=false;verLista();if(era)setTimeout(function(){window.scrollTo(0,yLista)},0);document.getElementById('hT').textContent='info';document.getElementById('hInfo').hidden=false;document.getElementById('hPj').hidden=true;pjEl.hidden=true;info.hidden=false;rows.forEach(function(r){r.classList.remove('ab-pj')})}
+ rows.forEach(function(r,k){r.classList.toggle('ab-pj',k===i)});ponRuta(i)}
+function volver(){document.body.classList.remove('pjab');document.body.classList.remove('patria');document.body.classList.remove('ancho');document.body.classList.remove('arch');document.body.classList.remove('ed');document.body.classList.remove('hz');var era=document.body.classList.contains('enpj');document.body.classList.remove('enpj');document.getElementById('mVolver').hidden=true;document.getElementById('mInfo').hidden=false;verLista();if(era)setTimeout(function(){window.scrollTo(0,yLista)},0);document.getElementById('hT').textContent='info';document.getElementById('hInfo').hidden=false;document.getElementById('hPj').hidden=true;pjEl.hidden=true;info.hidden=false;rows.forEach(function(r){r.classList.remove('ab-pj')});ponRuta(-1)}
 document.getElementById('bVolver').onclick=volver;
 document.getElementById('mVolver').onclick=volver;
 document.getElementById('mInfo').onclick=function(){document.querySelector('.cab.k3').scrollIntoView({behavior:'smooth'})};
 document.getElementById('mSala').onclick=function(){document.getElementById('bSala').click();this.title=document.documentElement.classList.contains('sala')?'día':'sala'};
+/* rutas: cada proyecto tiene su dirección (#tenemos-patria) y el botón atrás del navegador funciona */
+var SLUG=(function(){var vis={};return P.map(function(p){var b=String(p.t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'p';if(vis[b])b+='-'+String(p.c||'2').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-');vis[b]=1;return b})})();
+var TIT0=document.title,enRuta=false;
+function ponRuta(i){document.title=i>=0?P[i].t+' · '+TIT0:TIT0;if(enRuta)return;var h=i>=0?'#'+SLUG[i]:'';if((location.hash||'')===h)return;try{if(i>=0)history.pushState({p:i},'',h);else history.pushState({},'',location.pathname+location.search)}catch(e){}}
+function leeRuta(){var h=decodeURIComponent((location.hash||'').slice(1)),i=SLUG.indexOf(h);enRuta=true;try{if(i>=0){if(P[i].pt&&!MOV.matches){ve(i);activa(i,true)}ficha(i)}else if(h!=='cv'&&document.body.classList.contains('pjab'))volver()}finally{enRuta=false}}
+window.addEventListener('popstate',leeRuta);
+if(location.hash&&location.hash!=='#cv')setTimeout(leeRuta,0);
 document.getElementById('mHome').onclick=inicio;
 /* móvil: sin ratón, el vídeo de cada proyecto se reproduce solo cuando está en pantalla */
 var ioM=new IntersectionObserver(function(es){if(!MOV.matches)return;es.forEach(function(e){var v=e.target.querySelector('video.vh');if(!v){var ii=+e.target.dataset.i;if(e.isIntersecting)arranca(ii);else if(anim&&anim.i===ii)para();return}var pl=e.target.querySelector('.pl');
