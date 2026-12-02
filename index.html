@@ -1088,7 +1088,8 @@ html.ix .fil button sup{font-size:inherit!important;letter-spacing:inherit}
 /* índice: títulos enteros, nunca cortados con puntos suspensivos */
 html.ix #idx .row .t,html.ix #mMenuL .row .t{white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
 html.ix #idx .row .l,html.ix #mMenuL .row .l{align-items:baseline}
-@media(min-width:821px) and (max-width:1280px){html.ix .fil{gap:0 1.6ch!important}html.ix #idx .row .a{padding-left:calc(var(--ci,0)*1ch)!important}}
+html.ix #idx .row .t,html.ix #mMenuL .row .t{overflow-wrap:anywhere}
+@media(min-width:821px) and (max-width:1199px){html.ix #idx .row .l{grid-template-columns:5ch minmax(0,1fr) 4ch!important}html.ix #idx .row .a{display:none!important}html.ix .fil{gap:0 1.4ch!important;padding-left:calc(5ch + 1.2ch)!important}}
 /* sin mayúsculas fuera de la ficha técnica */
 html.ix .cab,html.ix .cab a,html.ix .cab .g,html.ix .mbar,html.ix .mbar a,#mMenuL .mmc,html.ix #mMenuL,html.ix #mMenuL .mmc,html.ix #mMenuL .mcto,html.ix #mMenuL .mcto button,#fotos .fr figcaption,.piem .pm-m,.piem .pm-t,.piem .pm-ix,.hoy,.rt0,.sigue .sgh{text-transform:none!important;letter-spacing:.01em!important}
 /* letra mínima legible */
@@ -1104,15 +1105,16 @@ html.ix .cab,html.ix .cab a,html.ix .cab .g,html.ix .mbar,html.ix .mbar a,#mMenu
  html.ix .fil button{padding:12px 0!important}
  .fx a,#pj a,#info a,html.ix #mMenuL .mcto button,html.ix #mMenuL .mcto a{display:inline-block;padding:8px 0;margin:-8px 0}
  #mHome{display:inline-block;padding:10px 0;margin:-10px 0}
+ #info button,.hoy,.rt0{padding:10px 0!important;margin-top:-10px!important;margin-bottom:-10px!important}
  /* quién es, nada más entrar */
- body:not(.enpj) .quien{display:block;order:0;margin:-2px 0 4px;font:400 12px/1.5 var(--mono);color:var(--gris)}
+ body:not(.enpj) .quien{display:block;order:0;margin:-2px 0 4px;font:400 11px/1.5 var(--mono);color:var(--gris)}
  /* nombre del encabezado: menos desenfoque, que no engorde */
  .mbar,.mbar *{text-shadow:0 0 .5px currentColor,0 .2px 1.2px var(--sangra)!important}
 }
 </style><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&family=VT323&display=swap" rel="stylesheet"></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="imprenta" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale=".9" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="1" seed="3" result="p"/><feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.72" result="poro"/><feComposite in="d" in2="poro" operator="in"/></filter></svg>
 <div id="cur" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="mbar"><a href="#" id="mHome" class="logo">mateo sanz román</a><span><button id="mVolver" hidden title="volver" aria-label="volver"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M12 7H2.5M6.5 3 2.5 7l4 4" stroke="currentColor" fill="none"/></svg></button><button id="mInfo" class="tx">cv</button><button id="mMenu" title="proyectos" aria-label="proyectos"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M1.5 3.5h11M1.5 7h11M1.5 10.5h11" stroke="currentColor" fill="none"/></svg></button><button id="mSala" title="sala" aria-label="sala"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor"/><path d="M7 1.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg></button></span></div>
-<p class="quien">artista visual · dirección, fotografía, instalación</p><div class="cab k1"><h1 class="h1l"><a href="#" id="home" class="logo">mateo sanz román</a></h1><span class="g"></span></div>
+<p class="quien">artista visual — dirección, foto, instalación</p><div class="cab k1"><h1 class="h1l"><a href="#" id="home" class="logo">mateo sanz román</a></h1><span class="g"></span></div>
 <div class="cab k2"><span id="now"></span><span class="der2"><a id="ver" target="_blank" rel="noopener"></a><button id="bCerrarHz" class="tx sg" title="cerrar" aria-label="cerrar">×</button><button id="bSala" title="sala" aria-label="sala"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor"/><path d="M7 1.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg></button></span></div>
 <div class="cab k3"><span class="g" id="hT">info</span><span class="der2" id="hInfo"><button id="bTodo" title="desplegar todo" aria-label="desplegar todo"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M2 7h10" stroke="currentColor" fill="none"/></svg></button><button id="bCV" class="tx">cv</button></span><span class="der2" id="hPj" hidden><button id="bVolver" title="volver a info" aria-label="volver a info"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M12 7H2.5M6.5 3 2.5 7l4 4" stroke="currentColor" fill="none"/></svg></button></span></div>
 <div class="zona k1"><nav class="fil" id="fil"></nav><div id="idx"></div></div>
