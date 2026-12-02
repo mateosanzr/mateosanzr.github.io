@@ -2378,7 +2378,7 @@ function pasa(d){var j=vecino(d);if(j<0||mov)return;mov=true;
   if(MOV.matches)window.scrollTo(0,0);
   if(!red)['proy','pj'].forEach(function(id){var e=document.getElementById(id);if(e&&!e.hidden)e.animate([{transform:'translateX('+(d*48)+'px)',opacity:0},{transform:'none',opacity:1}],{duration:480,easing:'cubic-bezier(0,0,.2,1)'})});
   rotula();setTimeout(function(){mov=false},300)},red?0:260)}
-bs.forEach(function(b){b.onclick=function(){pasa(+b.dataset.d)}});
+bs.forEach(function(b){b.onclick=function(e){if(e.detail)b.blur();pasa(+b.dataset.d)}});
 new MutationObserver(rotula).observe(document.body,{attributes:true,attributeFilter:['class']});
 document.addEventListener('keydown',function(e){var B=document.body.classList;if(!B.contains('pjab')||B.contains('hz')||B.contains('ancho')||B.contains('menu'))return;
  if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;var t=e.target;if(t&&/INPUT|TEXTAREA|SELECT/.test(t.tagName))return;
