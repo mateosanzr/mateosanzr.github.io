@@ -1114,16 +1114,16 @@ html.ix .cab,html.ix .cab a,html.ix .cab .g,html.ix .mbar,html.ix .mbar a,#mMenu
 button,input,textarea,select{text-shadow:inherit}
 /* ===== móvil: sin el bloque de info al final de la portada (el contacto y el cv siguen en el menú) ===== */
 @media(max-width:820px){#info,.cab.k3{display:none!important}}
-/* ===== archivo: campo de fotos sueltas que aparecen y desaparecen solas ===== */
+/* ===== archivo: rejilla editorial de fotos sueltas que aparecen y desaparecen solas ===== */
 .aix{position:relative;display:flex;flex-direction:column;height:calc(100vh - 64px);font:400 10.5px/1.6 var(--mono);color:var(--tinta)}
-.aixH{display:flex;justify-content:space-between;color:var(--gris);border-bottom:1px solid var(--linea);padding-bottom:4px;margin-bottom:14px}
+.aixH{display:grid;grid-template-columns:1fr auto auto;gap:0 3ch;color:var(--gris);border-bottom:1px solid var(--linea);padding-bottom:4px;margin-bottom:18px}
 .aixE{color:var(--gris)}.aixE:hover{color:var(--tinta)}
-.aixC{position:relative;flex:1;overflow:hidden}
-.aixC figure{position:absolute;margin:0;cursor:zoom-in}
-.aixC figure img{display:block;width:100%;height:auto}
-.aixC figcaption{margin-top:4px;color:var(--gris);font-size:9.5px;line-height:1.3}
-.aixC figure:hover figcaption{color:var(--tinta)}
-@media(max-width:820px){.aix{height:calc(100svh - 110px);font-size:12px}.aixC figcaption{font-size:10.5px}}
+.aixC{flex:1;display:grid;gap:22px 14px;min-height:0;overflow:hidden}
+.aixC figure{margin:0;align-self:start;justify-self:start;width:var(--w,100%);min-width:0;cursor:zoom-in}
+.aixC figure img{display:block;max-width:100%;max-height:calc(var(--ch,200px) - 26px);width:auto;height:auto}
+.aixC figcaption{display:flex;justify-content:space-between;gap:1ch;margin-top:6px;padding-top:3px;border-top:1px solid var(--linea);color:var(--gris);font-size:9.5px;line-height:1.3}
+.aixC figure:hover figcaption{color:var(--tinta);border-top-color:var(--tinta)}
+@media(max-width:820px){.aix{height:calc(100svh - 110px);font-size:12px}.aixC{gap:18px 12px}.aixC figcaption{font-size:10.5px}}
 </style><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&family=VT323&display=swap" rel="stylesheet"></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="imprenta" x="-2%" y="-10%" width="104%" height="120%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale=".9" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="1" seed="3" result="p"/><feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.72" result="poro"/><feComposite in="d" in2="poro" operator="in"/></filter></svg>
 <div id="cur" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="mbar"><a href="#" id="mHome" class="logo">mateo sanz román</a><span><button id="mVolver" hidden title="volver" aria-label="volver"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M12 7H2.5M6.5 3 2.5 7l4 4" stroke="currentColor" fill="none"/></svg></button><button id="mInfo" class="tx">cv</button><button id="mMenu" title="proyectos" aria-label="proyectos"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><path d="M1.5 3.5h11M1.5 7h11M1.5 10.5h11" stroke="currentColor" fill="none"/></svg></button><button id="mSala" title="sala" aria-label="sala"><svg class="ic" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor"/><path d="M7 1.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg></button></span></div>
@@ -2325,26 +2325,27 @@ var pie=document.querySelector('footer span');if(pie&&S.lema)pie.textContent=S.l
   encola();
   var ic=E.querySelector('.ic[data-o="'+({cruci:'juegos',sopa:'juegos',sudoku:'juegos'}[abrir]||abrir)+'"]');if(ic)ic.classList.add('on')}
 
- /* ===== archivo: campo de fotos sueltas, sin fechas; aparecen y desaparecen solas ===== */
+ /* ===== archivo: fotos sueltas sobre una rejilla editorial; cada una en su casilla, alineada arriba a la izquierda, sin solaparse ===== */
  window.montaAix=function(i){var p=P[i],pd=function(x){x=String(x);while(x.length<3)x='0'+x;return x};
   var T=function(u){return u.replace(/([^/]+)$/,'t/$1')},F=[];p.gr.forEach(function(g){g.fotos.forEach(function(u){F.push(u)})});
   for(var z=F.length-1;z>0;z--){var jj=Math.floor(Math.random()*(z+1)),t=F[z];F[z]=F[jj];F[jj]=t}
   var g0=GAL.length;GAL.push(F);
-  proyEl.innerHTML='<div class="aix"><div class="aixH"><span>archivo personal · '+F.length+'</span><button class="aixE">escritorio ↗</button></div><div class="aixC"></div><div hidden><span class="ct" data-g="'+g0+'"></span></div></div>';
-  var X=proyEl.querySelector('.aix'),C=X.querySelector('.aixC'),MOV2=window.matchMedia('(max-width:820px)'),pausa=false,sig=0,ocup={},cola=[];
-  function dims(){return MOV2.matches?[3,6]:[8,4]}
+  proyEl.innerHTML='<div class="aix"><div class="aixH"><span>archivo personal</span><span>'+pd(F.length)+'</span><button class="aixE">escritorio ↗</button></div><div class="aixC"></div><div hidden><span class="ct" data-g="'+g0+'"></span></div></div>';
+  var X=proyEl.querySelector('.aix'),C=X.querySelector('.aixC'),MOV2=window.matchMedia('(max-width:820px)'),pausa=false,sig=0,ocup={},cola=[],ANCH=[100,100,82,64];
+  function dims(){return MOV2.matches?[2,4]:[6,3]}
+  function rej(){var d=dims();C.style.gridTemplateColumns='repeat('+d[0]+',minmax(0,1fr))';C.style.gridTemplateRows='repeat('+d[1]+',minmax(0,1fr))';
+   C.style.setProperty('--ch',(C.clientHeight-(d[1]-1)*parseFloat(getComputedStyle(C).rowGap||0))/d[1]+'px')}
   function pon(){var d=dims(),cs=d[0],rs=d[1],lib=[];for(var c=0;c<cs*rs;c++)if(!ocup[c])lib.push(c);if(!lib.length)return;
    var ce=lib[Math.floor(Math.random()*lib.length)],k=sig%F.length;sig++;
-   var cw=C.clientWidth/cs,ch=C.clientHeight/rs,w=Math.round(cw*(.5+Math.random()*.38));
-   var f=document.createElement('figure');f.style.left=((ce%cs)*cw+Math.random()*(cw-w))+'px';f.style.top=(Math.floor(ce/cs)*ch+Math.random()*ch*.3)+'px';f.style.width=w+'px';
-   f.innerHTML='<img alt="" src="'+T(F[k])+'"><figcaption>'+pd(k+1)+'</figcaption>';var im=f.querySelector('img');im.onerror=function(){im.onerror=null;im.src=F[k]};
+   var f=document.createElement('figure');f.style.gridColumn=(ce%cs+1);f.style.gridRow=(Math.floor(ce/cs)+1);f.style.setProperty('--w',ANCH[Math.floor(Math.random()*ANCH.length)]+'%');
+   f.innerHTML='<img alt="" src="'+T(F[k])+'"><figcaption><span>'+pd(k+1)+'</span><span>'+pd(F.length)+'</span></figcaption>';var im=f.querySelector('img');im.onerror=function(){im.onerror=null;im.src=F[k]};
    f.onmouseenter=function(){pausa=true};f.onmouseleave=function(){pausa=false};f.onclick=function(){abreLB(g0,k)};
    ocup[ce]=1;f._c=ce;C.appendChild(f);cola.push(f);
-   var max=Math.round(cs*rs*.45);while(cola.length>max){var o=cola.shift();delete ocup[o._c];o.remove()}}
-  for(var q=0;q<(MOV2.matches?7:12);q++)setTimeout(pon,q*70);
-  (function late(){if(!X.isConnected)return;if(!pausa&&lb.hidden)pon();setTimeout(late,LENTO?3000:900)})();
+   var max=Math.round(cs*rs*.5);while(cola.length>max){var o=cola.shift();delete ocup[o._c];o.remove()}}
+  rej();for(var q=0;q<(MOV2.matches?4:9);q++)setTimeout(pon,q*80);
+  (function late(){if(!X.isConnected)return;if(!pausa&&lb.hidden)pon();setTimeout(late,LENTO?3000:1100)})();
   X.querySelector('.aixE').onclick=function(){enEgg('fotos')};
-  window.addEventListener('resize',function re(){if(!X.isConnected){window.removeEventListener('resize',re);return}cola.forEach(function(o){o.remove()});cola=[];ocup={}})};
+  window.addEventListener('resize',function re(){if(!X.isConnected){window.removeEventListener('resize',re);return}cola.forEach(function(o){o.remove()});cola=[];ocup={};rej()})};
  /* entradas: el archivo, los milisegundos y la fecha llevan al mismo escritorio */
  var _vp=verProyecto;verProyecto=function(i){_vp(i);if(P[i]&&P[i].gr&&P[i].gr.length)montaAix(i)};
  function enEgg(a){var D=window._dat;if(!D||!D.egg)return;D.egg('','','<div class="esc" id="escH"></div>','');var E=document.getElementById('escH');if(E){E.removeAttribute('id');montar(E,a)}}
