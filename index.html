@@ -2349,7 +2349,7 @@ var pie=document.querySelector('footer span');if(pie&&S.lema)pie.textContent=S.l
    im.onload=function(){setTimeout(function(){f.style.visibility=''},n*140)};im.onerror=function(){im.onerror=null;im.src=F[o.k]};
    f.onmouseenter=function(){pausa=true};f.onmouseleave=function(){pausa=false};f.onclick=function(){abreLB(g0,o.k)};C.appendChild(f);return f}
   /* una fila: fotos a la misma altura; en modo línea, sus horizontes caen sobre la misma recta */
-  function fila(m,top,bh,W,alinX){var n=m==='color'?4+Math.round(Math.random()):3+Math.round(Math.random()),g=grupo(m,n),h=bh*(m==='linea'?.82:.62+Math.random()*.18);
+  function fila(m,top,bh,W,alinX){var n=m==='color'?5+Math.round(Math.random()):4+Math.round(Math.random()),g=grupo(m,n),h=bh*(m==='linea'?.58+Math.random()*.14:.46+Math.random()*.16),GAP=m==='linea'?6:14;
    var tot=function(){return g.reduce(function(s,o){return s+o.a*h},0)+GAP*(g.length-1)};
    while(tot()>W&&g.length>2)g.pop();if(tot()>W)h=h*W/tot();
    var ly=0;if(m==='linea'){var mh=Math.max.apply(0,g.map(function(o){return o.hy})),mb=Math.max.apply(0,g.map(function(o){return 1-o.hy}));if((mh+mb)*h>bh)h=bh/(mh+mb);if(tot()>W)h=h*W/tot();ly=top+mh*h+(bh-(mh+mb)*h)/2}
