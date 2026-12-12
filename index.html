@@ -2346,7 +2346,7 @@ var pie=document.querySelector('footer span');if(pie&&S.lema)pie.textContent=S.l
   function linea(x,y,w,h){var d=document.createElement('i');d.className='aixL';d.style.left=x+'px';d.style.top=y+'px';d.style.width=w+'px';d.style.height=h+'px';C.appendChild(d);return d}
   function pieza(o,x,y,w,h,n){var f=document.createElement('figure');f.style.left=x+'px';f.style.top=y+'px';f.style.width=w+'px';f.style.height=h+'px';f.style.visibility='hidden';
    f.innerHTML='<img alt="" src="'+T(F[o.k])+'">';var im=f.querySelector('img');
-   im.onload=function(){setTimeout(function(){f.style.visibility=''},n*140)};im.onerror=function(){im.onerror=null;im.src=F[o.k]};
+   im.onload=function(){setTimeout(function(){f.style.visibility=''},n*80)};im.onerror=function(){im.onerror=null;im.src=F[o.k]};
    f.onmouseenter=function(){pausa=true};f.onmouseleave=function(){pausa=false};f.onclick=function(){abreLB(g0,o.k)};C.appendChild(f);return f}
   /* una fila: fotos a la misma altura; en modo línea, sus horizontes caen sobre la misma recta */
   function fila(m,top,bh,W,alinX){var n=m==='color'?5+Math.round(Math.random()):4+Math.round(Math.random()),g=grupo(m,n),h=bh*(m==='linea'?.58+Math.random()*.14:.46+Math.random()*.16),GAP=m==='linea'?6:14;
@@ -2373,7 +2373,7 @@ var pie=document.querySelector('footer span');if(pie&&S.lema)pie.textContent=S.l
    [A,B].forEach(function(R){R.p.forEach(function(q){pieza(q.o,q.x,q.y,q.w,q.h,q.j)})});
    if(B.hit!=null&&A.vx!=null){var a1=A.p.filter(function(q){return Math.abs(q.x+q.o.vx*q.w-A.vx)<1})[0],b1=B.p[B.hit];if(a1&&b1){var y1=a1.y+a1.h,y2=b1.y;if(y2>y1)linea(Math.round(A.vx),y1,1,y2-y1)}}}
   baraja();setTimeout(compone,60);
-  (function late(){if(!X.isConnected)return;setTimeout(function(){if(!X.isConnected)return;if(!pausa&&lb.hidden)compone();late()},LENTO?14000:7000)})();
+  (function late(){if(!X.isConnected)return;setTimeout(function(){if(!X.isConnected)return;if(!pausa&&lb.hidden)compone();late()},LENTO?8000:3200)})();
   window.addEventListener('resize',function re(){if(!X.isConnected){window.removeEventListener('resize',re);return}compone()})};
  /* entradas: el archivo, los milisegundos y la fecha llevan al mismo escritorio */
  var _vp=verProyecto;verProyecto=function(i){_vp(i);if(P[i]&&P[i].gr&&P[i].gr.length)montaAix(i)};
