@@ -1116,8 +1116,6 @@ button,input,textarea,select{text-shadow:inherit}
 @media(max-width:820px){#info,.cab.k3{display:none!important}}
 /* ===== archivo: rejilla editorial de fotos sueltas que aparecen y desaparecen solas ===== */
 .aix{position:relative;display:flex;flex-direction:column;height:calc(100vh - 64px);padding-top:4px;font:400 10.5px/1.6 var(--mono);color:var(--tinta)}
-.aixH{display:grid;grid-template-columns:1fr auto auto;gap:0 3ch;color:var(--gris);border-bottom:1px solid var(--linea);padding-bottom:4px;margin-bottom:18px}
-.aixE{color:var(--gris)}.aixE:hover{color:var(--tinta)}
 .aixC{flex:1;display:grid;gap:22px 14px;min-height:0;overflow:hidden}
 .aixC figure{margin:0;align-self:start;justify-self:start;width:var(--w,100%);min-width:0;cursor:zoom-in}
 .aixC figure img{display:block;max-width:100%;max-height:calc(var(--ch,200px) - 26px);width:auto;height:auto}
@@ -2338,7 +2336,7 @@ var pie=document.querySelector('footer span');if(pie&&S.lema)pie.textContent=S.l
   function pon(){var d=dims(),cs=d[0],rs=d[1],lib=[];for(var c=0;c<cs*rs;c++)if(!ocup[c])lib.push(c);if(!lib.length)return;
    var ce=lib[Math.floor(Math.random()*lib.length)],k=sig%F.length;sig++;
    var f=document.createElement('figure');f.style.gridColumn=(ce%cs+1);f.style.gridRow=(Math.floor(ce/cs)+1);f.style.setProperty('--w',ANCH[Math.floor(Math.random()*ANCH.length)]+'%');
-   f.innerHTML='<img alt="" src="'+T(F[k])+'"><figcaption>'+pd(k+1)+'</figcaption>';var im=f.querySelector('img');im.onerror=function(){im.onerror=null;im.src=F[k]};
+   f.innerHTML='<img alt="" src="'+T(F[k])+'"><figcaption>'+pd(k+1)+'</figcaption>';var im=f.querySelector('img');f.style.visibility='hidden';im.onload=function(){f.style.visibility=''};im.onerror=function(){im.onerror=null;im.src=F[k]};
    f.onmouseenter=function(){pausa=true};f.onmouseleave=function(){pausa=false};f.onclick=function(){abreLB(g0,k)};
    ocup[ce]=1;f._c=ce;C.appendChild(f);cola.push(f);
    var max=Math.round(cs*rs*.5);while(cola.length>max){var o=cola.shift();delete ocup[o._c];o.remove()}}
