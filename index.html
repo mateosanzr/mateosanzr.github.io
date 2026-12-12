@@ -1122,7 +1122,13 @@ button,input,textarea,select{text-shadow:inherit}
 .aixL{position:absolute;display:block;background:var(--gris);opacity:.45;z-index:0;pointer-events:none}
 @media(max-width:820px){.aix{height:calc(100svh - 110px)}}
 /* ===== iconos con la misma tinta desenfocada que el texto ===== */
-svg.ic,svg.ar{filter:drop-shadow(0 0 .6px currentColor) drop-shadow(0 .3px 1.6px var(--sangra))!important}
+svg.ic,svg.ar{filter:drop-shadow(0 0 1px currentColor) drop-shadow(0 .3px 2px var(--sangra))!important}
+/* mismo grosor que el trazo de las letras y mismo color que el texto al que acompañan */
+svg.ic path,svg.ic circle,svg.ic rect,svg.ic line,svg.ar path{stroke-width:1.3px;stroke-linecap:square}
+.mbar button,html.ix .mbar button,.cab.k1 button{color:var(--tinta)}
+@media(max-width:820px){.mbar svg.ic{filter:drop-shadow(0 0 .5px currentColor) drop-shadow(0 .2px 1.2px var(--sangra))!important}}
+/* los signos sueltos (×, ▶, ←, →) en la misma letra mono que el resto, no en serif */
+button.sg,.cab button.sg,.mbar button.sg,.cab button.tx.sg{font-family:var(--mono)!important;font-size:14px!important;font-weight:400}
 /* archivo: número de cada foto, con la letra de la web */
 .aixC figure figcaption{position:absolute;left:0;top:100%;margin-top:4px;font:400 10.5px/1 var(--mono);color:var(--gris);white-space:nowrap}
 .aixC figure:hover figcaption{color:var(--tinta)}
