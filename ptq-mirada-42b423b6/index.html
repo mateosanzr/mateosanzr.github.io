@@ -2,133 +2,142 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow"><title>PTQ · La mirada</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-body{font-family:'JetBrains Mono','Courier New',monospace}
-section{background:#F1F1F2;color:#1F1BB5}
-h1,h2,h3,p{margin:0}
-.t{position:absolute;font-size:26px;line-height:1.3;font-weight:500;text-transform:uppercase;color:#1F1BB5}
-.cl{color:#F1F1F2}
-.s{font-size:24px;line-height:1.35;color:#1F1BB5}
-.s a{color:#1F1BB5}
-.m{font-size:60px;line-height:1.2;font-weight:500;color:#1F1BB5}
-.l{font-size:32px;line-height:1.4;color:#1F1BB5}
-.carta{position:absolute;left:48px;top:170px;width:1500px;display:flex;flex-direction:column;gap:44px}
-.carta p{font-size:36px;line-height:1.4;color:#1F1BB5}
-.g3{position:absolute;left:48px;top:170px;width:1824px;display:grid;grid-template-columns:1fr 1fr 1fr;column-gap:48px}
-.g3 h3{font-size:44px;line-height:1.2;font-weight:500;color:#1F1BB5;margin-bottom:36px}
-.g3 p{font-size:28px;line-height:1.35;color:#1F1BB5;margin-bottom:22px}
-.tb{border-collapse:collapse}
-.tb th{font-size:24px;font-weight:700;text-align:left;color:#1F1BB5;padding:16px 0;border-bottom:2px solid #1F1BB5}
-.tb td{font-size:28px;line-height:1.35;color:#1F1BB5;padding:20px 0;border-bottom:1px solid #A9A7DD}
-.dark{background:#1F1BB5}
-.big{font-size:88px;line-height:1.2;font-weight:500;color:#F1F1F2}
-.dark .s{color:#F1F1F2}
-.g2{position:absolute;left:48px;top:48px;width:1824px;display:grid;grid-template-columns:1fr 1fr;gap:72px 96px}
-.tri{position:absolute;left:520px;top:772px;width:1352px;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:56px}
-.tri .cr{margin-bottom:12px;opacity:.7}
-.x{font-size:30px;line-height:1.3;color:#1F1BB5;margin-bottom:10px}
-.q{font-size:40px;line-height:1.25;color:#1F1BB5;margin-bottom:18px}
-.qq{margin-bottom:56px}
-.col{position:absolute;left:48px;top:170px;width:1000px}
-.b{font-size:30px;line-height:1.45;color:#1F1BB5;margin-bottom:30px}
-.ly .q{font-size:34px;margin-bottom:10px}
-.ly .cr{font-size:20px;text-transform:uppercase;letter-spacing:.06em;color:#1F1BB5;opacity:.6;margin-bottom:44px}
-
-html,body{margin:0;background:#F1F1F2;color:#1F1BB5;font-family:'JetBrains Mono','Courier New',monospace}
-.sl{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid #C9C8E8}
-.s{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
-.vids{padding:4vw 2.5vw;border-bottom:1px solid #C9C8E8}
-.vids h3{margin:0 0 2vw;font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.06em}
-.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:24px}
-.v .f{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;overflow:hidden}
-.v img,.v iframe,.v video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
-.v .p{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:#F1F1F2;color:#1F1BB5;display:grid;place-items:center;font-size:20px;border:0;cursor:pointer}
-.v p{margin:10px 0 0;font-size:13px;line-height:1.4}
+:root{--bg:#F1F1F2;--ink:#1F1BB5;--soft:#6F6CC9;--line:#C9C8E8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'JetBrains Mono','Courier New',monospace;font-size:15px;line-height:1.55}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:1.5px solid var(--ink);outline-offset:3px}
+header{position:sticky;top:0;z-index:10;background:var(--bg);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px clamp(16px,3vw,40px);border-bottom:1px solid var(--line);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+header .b{text-decoration:none;font-weight:500}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;opacity:.6}nav a:hover{opacity:1}
+main{padding:0 clamp(16px,3vw,40px)}
+.hero{padding:clamp(40px,8vw,110px) 0 clamp(40px,6vw,80px)}
+h1{font-size:clamp(36px,6vw,84px);line-height:1.08;font-weight:500;margin:0}
+.k{text-transform:uppercase;letter-spacing:.06em;font-size:12px;margin:18px 0 clamp(30px,5vw,60px)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px}
+.sec{padding:clamp(56px,8vw,110px) 0;border-top:1px solid var(--line)}
+h2{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;margin:0 0 clamp(28px,4vw,48px)}
+h3{font-size:clamp(22px,2.4vw,32px);font-weight:500;line-height:1.2;margin:0 0 22px}
+h3.sub{margin-top:clamp(60px,8vw,100px);padding-top:24px;border-top:1px solid var(--line)}
+h4{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px;opacity:.7}
+h4.gl{margin:clamp(40px,5vw,64px) 0 16px}
+blockquote{margin:0 0 clamp(48px,6vw,80px);font-size:clamp(22px,3vw,40px);line-height:1.3;max-width:1300px}
+blockquote cite{display:block;font-style:normal;font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;margin-top:18px}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,90px);margin-bottom:clamp(36px,5vw,60px)}
+.txt p{font-size:clamp(16px,1.35vw,20px);margin:0 0 1em;max-width:720px}
+.ly{list-style:none;margin:0;padding:0}
+.ly li{font-size:clamp(16px,1.3vw,19px);margin-bottom:18px}
+.ly span,.refs span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;margin-top:3px}
+.refs{list-style:none;margin:0;padding:0}
+.refs li{padding:10px 0;border-bottom:1px solid var(--line)}
+.refs li:first-child{border-top:1px solid var(--line)}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;background:#E2E1EC;transition:opacity .2s}
+.z{display:block;width:100%;cursor:zoom-in}.z:hover img{opacity:.85}
+.gal{columns:4 220px;column-gap:14px}
+.gal figure{break-inside:avoid;margin-bottom:14px}
+.gal.obra{columns:3 280px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.row img{aspect-ratio:4/3;object-fit:cover}
+.duo img{aspect-ratio:3/4;object-fit:cover}
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:20px;margin-bottom:clamp(36px,5vw,60px)}
+.v .f{position:relative;aspect-ratio:16/9;background:#0d0c2a;overflow:hidden}
+.v img,.v iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.v .p{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--bg);color:var(--ink);display:grid;place-items:center;font-size:18px}
+.v p{margin:8px 0 0;font-size:12px}
+footer{display:flex;justify-content:space-between;padding:28px clamp(16px,3vw,40px);border-top:1px solid var(--line);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(241,241,242,.97);display:none;place-items:center;padding:56px 16px 72px}
+#lb.open{display:grid}
+#lb img{max-width:100%;max-height:calc(100vh - 140px);object-fit:contain}
+#lbx{position:absolute;top:16px;right:20px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+#lb .ctl{position:absolute;bottom:18px;left:0;right:0;display:flex;justify-content:center;gap:14px}
+#lb .ctl button{width:40px;height:40px;border:1px solid var(--ink);border-radius:50%}
+@media (max-width:760px){.two{grid-template-columns:1fr}.gal{columns:2;column-gap:10px}.gal figure{margin-bottom:10px}nav{gap:12px}}
 </style></head><body>
-<div class="sl" id="cover"><div class="s">
-<img src="img/ig_ojo.jpg" alt="Ojo impreso por partes en hojas unidas" id="e1-1ftwghs" style="position:absolute;width:459px;height:570px;object-fit:cover;top:50%;left:894px;transform:translateY(-50%)">
-<h1 class="m" style="position:absolute;left:48px;top:44px;width:1100px" id="e4-1ftwghs">Paco Te Quiero</h1>
-<p class="l" style="position:absolute;left:1280px;top:52px;width:592px" id="e5-1ftwghs">Concepto del EP 2027</p>
-</div></div>
-<div class="sl" id="idea"><div class="s">
-<h2 class="t" style="left:48px;top:48px;width:1000px">La idea</h2>
-<div class="col" style="width:880px;top:150px">
-<p class="q" style="font-size:34px;margin-bottom:28px">«Este EP trata sobre cómo el narrador es capaz de dañar a su entorno... Se cuestiona si ese daño va implícito en su identidad o de verdad puede cambiar.»</p>
-<p class="cr" style="font-size:20px;text-transform:uppercase;letter-spacing:.06em;color:#1F1BB5;opacity:.6">Paco Te Quiero, sobre el EP</p>
+<header><a href="#top" class="b">Paco Te Quiero · La mirada</a><nav><a href="#idea">Idea</a><a href="#videoclip">Videoclip</a><a href="#fotos">Fotos</a><a href="#grafica">Diseño gráfico</a><a href="#videos">Vídeos</a></nav></header>
+<main id="top">
+<section class="hero">
+<h1>Paco Te Quiero<br>La mirada</h1><p class="k">Concepto del EP 2027</p>
+<div class="duo"><figure><button class="z" data-full="img/ig_ojo.jpg"><img src="img/ig_ojo.jpg" alt="Ojo impreso por partes en hojas unidas" loading="lazy"></button></figure><figure><button class="z" data-full="img/camaras.jpg"><img src="img/camaras.jpg" alt="Persona de negro rodeada de cámaras en trípodes" loading="lazy"></button></figure></div>
+</section>
+
+<section id="idea" class="sec">
+<h2>La idea</h2>
+<blockquote>«Este EP trata sobre cómo el narrador es capaz de dañar a su entorno... Se cuestiona si ese daño va implícito en su identidad o de verdad puede cambiar.»<cite>Paco Te Quiero, sobre el EP</cite></blockquote>
+<div class="two">
+<div class="txt">
+<h3>Culpa e identidad</h3>
+<p>Hacer daño nos obliga a mirarnos, y al mirarnos nos preguntamos quiénes somos.</p>
+<p>La respuesta nunca es una sola: depende de lo que hicimos, de lo que nos contamos y de cómo nos miran los demás. Y como la culpa vuelve, la pregunta también.</p>
+<p>¿Somos la imagen que los demás tienen de nosotros, o podemos cambiar? Lo que queda es qué hacemos con esa imagen.</p>
+<p>Sobre esto se construye todo el imaginario visual del EP.</p>
 </div>
-<img src="img/ig_trip.jpg" alt="" style="position:absolute;object-fit:cover;top:644px;left:351px;width:470px;height:388px;box-sizing:border-box" id="e4-1xmkty2">
-<img src="img/ig_retic.jpg" alt="" style="position:absolute;object-fit:cover;top:660px;left:1148px;width:452px;height:372px;box-sizing:border-box" id="e8-1xmkty2">
-</div></div>
-<div class="sl" id="imagen"><div class="s">
-<h2 class="t" style="left:48px;top:48px;width:780px">Culpa e identidad</h2>
-<div class="col" style="width:840px;top:150px">
-<p class="b">Hacer daño nos obliga a mirarnos, y al mirarnos nos preguntamos quiénes somos.</p>
-<p class="b">La respuesta nunca es una sola: depende de lo que hicimos, de lo que nos contamos y de cómo nos miran los demás. Y como la culpa vuelve, la pregunta también.</p>
-<p class="b">¿Somos la imagen que los demás tienen de nosotros, o podemos cambiar? Lo que queda es qué hacemos con esa imagen.</p>
-<p class="b">Sobre esto se construye todo el imaginario visual del EP.</p>
+<ul class="ly"><li>«Grandes incendios provocados por mí»<span>Grandes incendios</span></li><li>«Mis manos huelen a gasolina una vez más»<span>Grandes incendios</span></li><li>«Empiezo a pensar que si yo me quería era porque tú me veías»<span>Empeora</span></li><li>«Antes me veías y ahora solo me miras»<span>Empeora</span></li><li>«Si renuncio a mí, ¿volvería junto a ti?»<span>Ciervo</span></li><li>«Igual soy yo la que debería cambiar»<span>Oscura</span></li></ul>
 </div>
-<div class="ly" style="position:absolute;left:1000px;top:150px;width:872px"><p class="q" style="font-size:28px;margin-bottom:4px">«Grandes incendios provocados por mí»</p><p class="cr" style="font-size:18px;margin-bottom:22px">Grandes incendios</p><p class="q" style="font-size:28px;margin-bottom:4px">«Mis manos huelen a gasolina una vez más»</p><p class="cr" style="font-size:18px;margin-bottom:22px">Grandes incendios</p><p class="q" style="font-size:28px;margin-bottom:4px">«Empiezo a pensar que si yo me quería era porque tú me veías»</p><p class="cr" style="font-size:18px;margin-bottom:22px">Empeora</p><p class="q" style="font-size:28px;margin-bottom:4px">«Antes me veías y ahora solo me miras»</p><p class="cr" style="font-size:18px;margin-bottom:22px">Empeora</p><p class="q" style="font-size:28px;margin-bottom:4px">«Si renuncio a mí, ¿volvería junto a ti?»</p><p class="cr" style="font-size:18px;margin-bottom:22px">Ciervo</p><p class="q" style="font-size:28px;margin-bottom:4px">«Igual soy yo la que debería cambiar»</p><p class="cr" style="font-size:18px;margin-bottom:22px">Oscura</p></div>
-<img src="img/ig_ojo.jpg" alt="Ojo impreso por partes en hojas unidas" style="position:absolute;left:508px;top:880px;width:444px;height:152px;object-fit:cover" id="e4-1p9x5oc">
-<img src="img/r140.jpg" alt="Cara en la oscuridad con el pelo en movimiento" style="position:absolute;left:1428px;top:880px;width:444px;height:152px;object-fit:cover" id="e6-1p9x5oc">
-</div></div>
-<div class="sl" id="video"><div class="s">
-<img src="img/camaras.jpg" alt="Persona de negro rodeada de cámaras en trípodes" style="position:absolute;left:872px;top:48px;width:492px;height:360px;object-fit:cover">
-<img src="img/mastil.jpg" alt="Mástil con pantallas pequeñas y un cable rosa" style="position:absolute;left:872px;top:424px;width:492px;height:438px;object-fit:cover">
-<img src="img/n6.jpg" alt="Espacio oscuro con una línea de luz" style="position:absolute;left:872px;top:878px;width:492px;height:154px;object-fit:cover">
-<img src="img/corro.jpg" alt="Corro de faros sobre trípodes, a oscuras" style="position:absolute;left:1380px;top:48px;width:492px;height:176px;object-fit:cover">
-<img src="img/cctv.jpg" alt="Lámpara hecha con cámaras de vigilancia y cables" style="position:absolute;left:1380px;top:240px;width:492px;height:274px;object-fit:cover">
-<img src="img/moviles.jpg" alt="Estructura con filas de móviles y sus cables" style="position:absolute;left:1380px;top:531px;width:492px;height:501px;object-fit:cover">
-<h2 class="t" style="left:48px;top:48px;width:780px">Videoclip</h2>
-<div class="col" style="width:760px"><p class="b">Un ejercicio de perspectiva: jugar con la imagen desde distintos puntos de vista simultaneos y distintas formas de capturar las acciones.</p><p class="b">Una misma situación vista desde varios sitios a la vez y vuelta a ver hacia atrás, a cámara lenta o repetida.</p><p class="b">La luz también cambia el punto de vista: al moverse, encenderse o apagarse, transforma el volumen y la sensación de una misma situación.</p><p class="b">Imágenes que no se ven del todo, detrás de plástico o entre niebla.</p></div>
-<div style="position:absolute;left:48px;bottom:48px;width:760px;color:#1F1BB5"><p style="font-size:20px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;margin-bottom:14px">Referencias</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">Surusinghe, <i>FRIED</i> — cámaras fijas en círculo</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">Yerai Cortés, <i>Sonar por bulerías</i> — muchos iPhone a la vez</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">Lars von Trier, <i>Melancholia</i> — cámara lenta</p><p style="font-size:22px;line-height:1.4">Harun Farocki, <i>Eye/Machine</i> — imagen de máquina</p></div>
-</div></div>
-<section class="vids" data-v='[{"t": "yt", "id": "KGymSkHrvis", "n": "Yerai Cortés — Sonar por bulerías (Mau Morgó)"}, {"t": "yt", "id": "25A5Y0_qHCc", "n": "Ecco2k — Aldehydes and Ketones"}]'><h3>Vídeos · videoclip</h3><div class="vg"></div></section><div class="sl" id="espacio"><div class="s">
-<img src="img/cortina.jpg" alt="Cortina de plástico transparente colgada de una estructura con pinzas" style="position:absolute;left:872px;top:48px;width:492px;height:315px;object-fit:cover">
-<img src="img/m3.jpg" alt="Focos en pies que dibujan un cubo de luz" style="position:absolute;left:872px;top:379px;width:492px;height:308px;object-fit:cover">
-<img src="img/chapas.jpg" alt="Estructura con chapas metálicas que reflejan la luz" style="position:absolute;left:872px;top:704px;width:492px;height:328px;object-fit:cover">
-<img src="img/zagreb.jpg" alt="Focos en el suelo con haces hacia arriba y humo" style="position:absolute;left:1380px;top:48px;width:492px;height:284px;object-fit:cover">
-<img src="img/rojo.jpg" alt="Cortina de plástico con un trazo de luz roja" style="position:absolute;left:1380px;top:348px;width:492px;height:472px;object-fit:cover">
-<img src="img/obra_puntales.jpg" alt="Sala con puntales y tabiques a medio montar" style="position:absolute;left:1380px;top:835px;width:492px;height:197px;object-fit:cover">
-<h2 class="t" style="left:48px;top:48px;width:780px">Videoclip · el espacio</h2>
-<div class="col" style="width:760px"><p class="b">La obra deja de parecer una obra y se convierte en una instalación: focos que se ven, luz que se enciende y se apaga, plásticos y niebla que no dejan ver del todo.</p></div>
-<div style="position:absolute;left:48px;bottom:48px;width:760px;color:#1F1BB5"><p style="font-size:20px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;margin-bottom:14px">Referencias</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">Viktor &amp; Rolf, <i>My First Car</i> — corro de focos</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">Olafur Eliasson, <i>1 m³ light</i> — focos que dibujan un volumen</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">NONOTAK, <i>DUAL</i> — luz que se mueve</p><p style="font-size:22px;line-height:1.4">Mark Manders — ver a medias tras el plástico</p></div>
-</div></div>
-<div class="sl" id="fotos"><div class="s">
-<img src="img/n36.jpg" alt="Niña con una raqueta, hombre apoyado en la pared y otro cargando un tablón" style="position:absolute;left:872px;top:48px;width:492px;height:345px;object-fit:cover">
-<img src="img/n31.jpg" alt="Dos chicas en un aparcamiento vacío a pleno sol, cada una a lo suyo" style="position:absolute;left:872px;top:409px;width:492px;height:302px;object-fit:cover">
-<img src="img/n47.jpg" alt="Mujer agachada dibujando un círculo en el suelo" style="position:absolute;left:872px;top:727px;width:492px;height:305px;object-fit:cover">
-<img src="img/n61.jpg" alt="Chico en primer plano dentro de un coche y tres personas moviéndose al fondo" style="position:absolute;left:1380px;top:48px;width:492px;height:340px;object-fit:cover">
-<img src="img/papeles.jpg" alt="Figura entre edificios con papeles volando" style="position:absolute;left:1380px;top:404px;width:492px;height:321px;object-fit:cover">
-<img src="img/n39.jpg" alt="Grupo corriendo y saltando junto a una pared blanca" style="position:absolute;left:1380px;top:741px;width:492px;height:291px;object-fit:cover">
-<h2 class="t" style="left:48px;top:48px;width:780px">Fotos</h2>
-<div class="col" style="width:760px"><p class="b">Las fotos son la mirada de otro. Pillan a la banda en mitad de algo, sin posar, cada uno a lo suyo.</p><p class="b">Alguien cerca y alguien lejos,</p></div>
-<div style="position:absolute;left:48px;bottom:48px;width:760px;color:#1F1BB5"><p style="font-size:20px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;margin-bottom:14px">Referencias</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">Tyler Mitchell — el grupo, cada uno a lo suyo</p><p style="font-size:22px;line-height:1.4">Julie Blackmon — en mitad de algo, primer plano y fondo</p></div>
-</div></div>
-<div class="sl" id="grafica"><div class="s">
-<img src="img/n99.jpg" alt="Imagen de un cuerpo impresa en un plástico transparente" style="position:absolute;left:872px;top:48px;width:492px;height:406px;object-fit:cover">
-<img src="img/cosido.jpg" alt="Foto de una pareja partida y cosida con hilo rojo" style="position:absolute;left:872px;top:470px;width:492px;height:277px;object-fit:cover">
-<img src="img/n79.jpg" alt="Camiseta desgastada con una letra escrita a boli azul, descentrada" style="position:absolute;left:872px;top:762px;width:492px;height:270px;object-fit:cover">
-<img src="img/n104.jpg" alt="Foto de una mano sujeta bajo una placa de plástico" style="position:absolute;left:1380px;top:48px;width:492px;height:311px;object-fit:cover">
-<img src="img/cartel.jpg" alt="Cartel escrito a mano pegado con cinta" style="position:absolute;left:1380px;top:375px;width:492px;height:327px;object-fit:cover">
-<img src="img/n64.jpg" alt="Camiseta con texto a mano y líneas tachadas" style="position:absolute;left:1380px;top:718px;width:492px;height:314px;object-fit:cover">
-<h2 class="t" style="left:48px;top:48px;width:780px">Diseño gráfico</h2>
-<div class="col" style="width:760px"><p class="b">La gráfica trata la imagen como revisamos lo que hicimos: se imprime, se interviene a mano y se vuelve a escanear, una vez más. Cada pasada la cambia y los errores se quedan.</p><p class="b">De ese proceso salen la portada, los pósters y la camiseta, con el texto escrito a mano.</p></div>
-<div style="position:absolute;left:48px;bottom:48px;width:760px;color:#1F1BB5"><p style="font-size:20px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;margin-bottom:14px">Referencias</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">La Folie — una tinta, sellos, serigrafía</p><p style="font-size:22px;line-height:1.4;margin-bottom:10px">Cartel de gira <i>Concrete Valley 0.5</i> (off the menu)</p><p style="font-size:22px;line-height:1.4">Cartel <i>Blejzyk Habiera Syruć [1+1+1]</i>, Galeria Kordegarda</p></div>
-</div></div>
-<section class="vids" data-v='[{"t": "yt", "id": "_v_2F0727jA", "n": "A Good Year x Horse Vision — YSL"}, {"t": "yt", "id": "qltdURp0bPU", "n": "notinbed — without you"}, {"t": "yt", "id": "QO2L4EMBx-U", "n": "Unflirt — Meet You Again"}, {"t": "yt", "id": "VZ9gaRpt-Ns", "n": "Yung Beef — STELL4RBLADE"}, {"t": "yt", "id": "ySlKLUaQbgo", "n": "Wait In Line"}, {"t": "yt", "id": "LxmcKF2elmE", "n": ""}, {"t": "yt", "id": "pXcjhVxmrew", "n": ""}, {"t": "yt", "id": "jdU16tnrt14", "n": "Oklou — take me by the hand ft. Bladee"}]'><h3>Más vídeos de referencia</h3><div class="vg"></div></section>
+<div class="row"><figure><button class="z" data-full="img/ig_trip.jpg"><img src="img/ig_trip.jpg" alt="Una misma escena repartida en tres marcos" loading="lazy"></button></figure><figure><button class="z" data-full="img/ig_retic.jpg"><img src="img/ig_retic.jpg" alt="Retícula de personas detrás de una capa translúcida" loading="lazy"></button></figure><figure><button class="z" data-full="img/r49.jpg"><img src="img/r49.jpg" alt="Chica caminando delante de un coche en llamas" loading="lazy"></button></figure><figure><button class="z" data-full="img/r140.jpg"><img src="img/r140.jpg" alt="Cara en la oscuridad con el pelo en movimiento" loading="lazy"></button></figure></div>
+</section>
+
+<section id="videoclip" class="sec">
+<h2>Videoclip</h2>
+<div class="two">
+<div class="txt">
+<p>Un ejercicio de perspectiva: jugar con la imagen desde distintos puntos de vista simultáneos y distintas formas de capturar las acciones.</p>
+<p>Una misma situación vista desde varios sitios a la vez y vuelta a ver hacia atrás, a cámara lenta o repetida.</p>
+<p>La luz también cambia el punto de vista: al moverse, encenderse o apagarse, transforma el volumen y la sensación de una misma situación.</p>
+<p>Imágenes que no se ven del todo, detrás de plástico o entre niebla.</p>
+</div>
+<div><h4>Referencias</h4><ul class="refs"><li>Surusinghe, <i>FRIED</i><span>cámaras fijas en círculo</span></li><li>Yerai Cortés, <i>Sonar por bulerías</i><span>muchos iPhone a la vez</span></li><li>Lars von Trier, <i>Melancholia</i><span>cámara lenta</span></li><li>Harun Farocki, <i>Eye/Machine</i><span>imagen de máquina</span></li></ul></div>
+</div>
+<div class="vg"><div class="v" data-id="KGymSkHrvis"><div class="f"><img src="https://i.ytimg.com/vi/KGymSkHrvis/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir Yerai Cortés — Sonar por bulerías (Mau Morgó)">▶</button></div><p>Yerai Cortés — Sonar por bulerías (Mau Morgó)</p></div><div class="v" data-id="25A5Y0_qHCc"><div class="f"><img src="https://i.ytimg.com/vi/25A5Y0_qHCc/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir Ecco2k — Aldehydes and Ketones">▶</button></div><p>Ecco2k — Aldehydes and Ketones</p></div></div>
+<div class="gal"><figure><button class="z" data-full="img/camaras.jpg"><img src="img/camaras.jpg" alt="Persona de negro rodeada de cámaras en trípodes" loading="lazy"></button></figure><figure><button class="z" data-full="img/n52.jpg"><img src="img/n52.jpg" alt="Rejilla con móviles encendidos y sus cables" loading="lazy"></button></figure><figure><button class="z" data-full="img/moviles.jpg"><img src="img/moviles.jpg" alt="Estructura con filas de móviles y sus cables" loading="lazy"></button></figure><figure><button class="z" data-full="img/mastil.jpg"><img src="img/mastil.jpg" alt="Mástil con pantallas pequeñas y un cable rosa" loading="lazy"></button></figure><figure><button class="z" data-full="img/cctv.jpg"><img src="img/cctv.jpg" alt="Lámpara hecha con cámaras de vigilancia y cables" loading="lazy"></button></figure><figure><button class="z" data-full="img/n6.jpg"><img src="img/n6.jpg" alt="Espacio oscuro con una línea de luz" loading="lazy"></button></figure><figure><button class="z" data-full="img/ig_proy.jpg"><img src="img/ig_proy.jpg" alt="Cara proyectada sobre una cortina" loading="lazy"></button></figure><figure><button class="z" data-full="img/manders.jpg"><img src="img/manders.jpg" alt="Objetos borrosos detrás de un plástico" loading="lazy"></button></figure><figure><button class="z" data-full="img/paneles.jpg"><img src="img/paneles.jpg" alt="Paneles translúcidos entre postes metálicos" loading="lazy"></button></figure><figure><button class="z" data-full="img/r157.jpg"><img src="img/r157.jpg" alt="Figura duplicada haciendo un globo de chicle" loading="lazy"></button></figure></div>
+
+<h3 class="sub">La localización · la obra</h3>
+<div class="two"><div class="txt"><p>Un edificio en obras en la Cerdanya. Salas vacías, tabiques a medio montar, puntales, pasillos largos y mucha penumbra.</p><p>La obra deja de parecer una obra y se convierte en una instalación: focos que se ven, luz que se enciende y se apaga, plásticos y niebla que no dejan ver del todo.</p></div>
+<div><h4>Referencias para el espacio</h4><ul class="refs"><li>Viktor &amp; Rolf, <i>My First Car</i><span>corro de focos</span></li><li>Olafur Eliasson, <i>1 m³ light</i><span>focos que dibujan un volumen</span></li><li>NONOTAK, <i>DUAL</i><span>luz que se mueve</span></li><li>Mark Manders<span>ver a medias tras el plástico</span></li></ul></div></div>
+<div class="gal obra"><figure><button class="z" data-full="img/obra_largo.jpg"><img src="img/obra_largo.jpg" alt="Sala larga y vacía de bloque gris" loading="lazy"></button></figure><figure><button class="z" data-full="img/obra_blanca.jpg"><img src="img/obra_blanca.jpg" alt="Sala de la obra con perfiles metálicos a la vista" loading="lazy"></button></figure><figure><button class="z" data-full="img/obra_hueco.jpg"><img src="img/obra_hueco.jpg" alt="Dos personas agachadas a contraluz al fondo de un pasillo oscuro de la obra" loading="lazy"></button></figure><figure><button class="z" data-full="img/obra_largo3.jpg"><img src="img/obra_largo3.jpg" alt="Pasillo de la obra con puntales y una figura al fondo" loading="lazy"></button></figure><figure><button class="z" data-full="img/obra_pilar.jpg"><img src="img/obra_pilar.jpg" alt="Espacio oscuro con un pilar redondo" loading="lazy"></button></figure><figure><button class="z" data-full="img/obra_puntales.jpg"><img src="img/obra_puntales.jpg" alt="Sala con puntales y tabiques a medio montar" loading="lazy"></button></figure><figure><button class="z" data-full="img/obra_rojo.jpg"><img src="img/obra_rojo.jpg" alt="Figura junto a perfiles metálicos en penumbra" loading="lazy"></button></figure><figure><button class="z" data-full="img/obra_material.jpg"><img src="img/obra_material.jpg" alt="Material de obra apilado y envuelto en plástico azul" loading="lazy"></button></figure></div>
+<h4 class="gl">Cómo puede transformarse</h4>
+<div class="gal"><figure><button class="z" data-full="img/corro.jpg"><img src="img/corro.jpg" alt="Corro de faros sobre trípodes, a oscuras" loading="lazy"></button></figure><figure><button class="z" data-full="img/corro2.jpg"><img src="img/corro2.jpg" alt="El mismo corro con toda la luz encendida, casi en blanco" loading="lazy"></button></figure><figure><button class="z" data-full="img/corro3.jpg"><img src="img/corro3.jpg" alt="Cochecito sobre una peana con los faros detrás" loading="lazy"></button></figure><figure><button class="z" data-full="img/m3.jpg"><img src="img/m3.jpg" alt="Focos en pies que dibujan un cubo de luz" loading="lazy"></button></figure><figure><button class="z" data-full="img/violeta.jpg"><img src="img/violeta.jpg" alt="Figura con abrigo violeta rodeada de focos sobre pies" loading="lazy"></button></figure><figure><button class="z" data-full="img/verde.jpg"><img src="img/verde.jpg" alt="Cuatro pies con focos pequeños cruzando haces en una sala oscura" loading="lazy"></button></figure><figure><button class="z" data-full="img/zagreb.jpg"><img src="img/zagreb.jpg" alt="Focos en el suelo con haces hacia arriba y humo" loading="lazy"></button></figure><figure><button class="z" data-full="img/ig_foco.jpg"><img src="img/ig_foco.jpg" alt="Persona cubierta de tela bajo un aro de focos muy quemado" loading="lazy"></button></figure><figure><button class="z" data-full="img/nonotak.jpg"><img src="img/nonotak.jpg" alt="Haces horizontales desde una torre en una nave con humo" loading="lazy"></button></figure><figure><button class="z" data-full="img/n105.jpg"><img src="img/n105.jpg" alt="Rodaje de noche en un bosque con un foco moviéndose" loading="lazy"></button></figure><figure><button class="z" data-full="img/cortina.jpg"><img src="img/cortina.jpg" alt="Cortina de plástico transparente colgada de una estructura con pinzas" loading="lazy"></button></figure><figure><button class="z" data-full="img/sala.jpg"><img src="img/sala.jpg" alt="Sala de paredes forradas de plástico con cables en el suelo" loading="lazy"></button></figure><figure><button class="z" data-full="img/rojo.jpg"><img src="img/rojo.jpg" alt="Cortina de plástico con un trazo de luz roja" loading="lazy"></button></figure><figure><button class="z" data-full="img/chapas.jpg"><img src="img/chapas.jpg" alt="Estructura con chapas metálicas que reflejan la luz" loading="lazy"></button></figure></div>
+</section>
+
+<section id="fotos" class="sec">
+<h2>Fotos</h2>
+<div class="two"><div class="txt"><p>Las fotos son la mirada de otro. Pillan a la banda en mitad de algo, sin posar, cada uno a lo suyo.</p><p>Alguien cerca y alguien lejos.</p></div>
+<div><h4>Referencias</h4><ul class="refs"><li>Tyler Mitchell<span>el grupo, cada uno a lo suyo</span></li><li>Julie Blackmon<span>en mitad de algo, primer plano y fondo</span></li></ul></div></div>
+<div class="gal"><figure><button class="z" data-full="img/n36.jpg"><img src="img/n36.jpg" alt="Niña con una raqueta, hombre apoyado en la pared y otro cargando un tablón" loading="lazy"></button></figure><figure><button class="z" data-full="img/n31.jpg"><img src="img/n31.jpg" alt="Dos chicas en un aparcamiento vacío a pleno sol, cada una a lo suyo" loading="lazy"></button></figure><figure><button class="z" data-full="img/n61.jpg"><img src="img/n61.jpg" alt="Chico en primer plano dentro de un coche y tres personas moviéndose al fondo" loading="lazy"></button></figure><figure><button class="z" data-full="img/papeles.jpg"><img src="img/papeles.jpg" alt="Figura entre edificios con papeles volando" loading="lazy"></button></figure><figure><button class="z" data-full="img/n47.jpg"><img src="img/n47.jpg" alt="Mujer agachada dibujando un círculo en el suelo" loading="lazy"></button></figure><figure><button class="z" data-full="img/n39.jpg"><img src="img/n39.jpg" alt="Grupo corriendo y saltando junto a una pared blanca" loading="lazy"></button></figure><figure><button class="z" data-full="img/n54.jpg"><img src="img/n54.jpg" alt="Chico y chica vestidos de boda en un solar con escombros" loading="lazy"></button></figure><figure><button class="z" data-full="img/n60.jpg"><img src="img/n60.jpg" alt="Grupo visto desde dentro de un coche, con una cara en el retrovisor" loading="lazy"></button></figure><figure><button class="z" data-full="img/n55.jpg"><img src="img/n55.jpg" alt="Chica sentada en primer plano y otra de pie al fondo en un descampado" loading="lazy"></button></figure><figure><button class="z" data-full="img/ig_tres.jpg"><img src="img/ig_tres.jpg" alt="Tres personas junto a un muro, cada una mirando a un lado" loading="lazy"></button></figure><figure><button class="z" data-full="img/lago.jpg"><img src="img/lago.jpg" alt="Grupo repartido junto a un lago" loading="lazy"></button></figure><figure><button class="z" data-full="img/n40.jpg"><img src="img/n40.jpg" alt="Dos personas en una playa oscura, una tumbada y otra de pie" loading="lazy"></button></figure><figure><button class="z" data-full="img/arbol.jpg"><img src="img/arbol.jpg" alt="Grupo repartido junto a un árbol" loading="lazy"></button></figure><figure><button class="z" data-full="img/hormigon.jpg"><img src="img/hormigon.jpg" alt="Figuras en un espacio vacío de hormigón" loading="lazy"></button></figure><figure><button class="z" data-full="img/n37.jpg"><img src="img/n37.jpg" alt="Chica jugando con un yoyó junto a una carretera" loading="lazy"></button></figure><figure><button class="z" data-full="img/n33.jpg"><img src="img/n33.jpg" alt="Mujer con una maleta y el pelo volando delante de un local cerrado" loading="lazy"></button></figure><figure><button class="z" data-full="img/n35.jpg"><img src="img/n35.jpg" alt="Dos personas sentadas sobre un coche envuelto en humo" loading="lazy"></button></figure><figure><button class="z" data-full="img/chispas.jpg"><img src="img/chispas.jpg" alt="Mujer de noche junto a unas chispas" loading="lazy"></button></figure></div>
+</section>
+
+<section id="grafica" class="sec">
+<h2>Diseño gráfico</h2>
+<div class="two"><div class="txt"><p>La gráfica trata la imagen como revisamos lo que hicimos: se imprime, se interviene a mano y se vuelve a escanear, una vez más. Cada pasada la cambia y los errores se quedan.</p><p>De ese proceso salen la portada, los pósters y la camiseta, con el texto escrito a mano.</p></div>
+<div><h4>Referencias</h4><ul class="refs"><li>La Folie<span>una tinta, sellos, serigrafía</span></li><li>Cartel de gira <i>Concrete Valley 0.5</i><span>off the menu</span></li><li>Cartel <i>Blejzyk Habiera Syruć [1+1+1]</i><span>Galeria Kordegarda</span></li></ul></div></div>
+<h4 class="gl">Portada y pósters</h4>
+<div class="gal"><figure><button class="z" data-full="img/n99.jpg"><img src="img/n99.jpg" alt="Imagen de un cuerpo impresa en un plástico transparente" loading="lazy"></button></figure><figure><button class="z" data-full="img/n104.jpg"><img src="img/n104.jpg" alt="Foto de una mano sujeta bajo una placa de plástico" loading="lazy"></button></figure><figure><button class="z" data-full="img/libro.jpg"><img src="img/libro.jpg" alt="Libro con la portada pintada a rotulador" loading="lazy"></button></figure><figure><button class="z" data-full="img/cosido.jpg"><img src="img/cosido.jpg" alt="Foto de una pareja partida y cosida con hilo rojo" loading="lazy"></button></figure><figure><button class="z" data-full="img/ig_papel.jpg"><img src="img/ig_papel.jpg" alt="Retrato impreso en un papel fino y pegado en otro" loading="lazy"></button></figure><figure><button class="z" data-full="img/ig_tela.jpg"><img src="img/ig_tela.jpg" alt="Imagen de unas piernas impresa en tela" loading="lazy"></button></figure><figure><button class="z" data-full="img/ig_luzf.jpg"><img src="img/ig_luzf.jpg" alt="Cartel de Luz Futuro con tinta gris sobre papel translúcido" loading="lazy"></button></figure><figure><button class="z" data-full="img/cartel.jpg"><img src="img/cartel.jpg" alt="Cartel escrito a mano pegado con cinta" loading="lazy"></button></figure><figure><button class="z" data-full="img/n67.jpg"><img src="img/n67.jpg" alt="Cartel de persona desaparecida pegado con cinta en una pared" loading="lazy"></button></figure><figure><button class="z" data-full="img/n68.jpg"><img src="img/n68.jpg" alt="Cartel rosa arrugado en una farola" loading="lazy"></button></figure><figure><button class="z" data-full="img/n90.jpg"><img src="img/n90.jpg" alt="Portada de catálogo con una foto y el título escrito a mano" loading="lazy"></button></figure><figure><button class="z" data-full="img/cuaderno.jpg"><img src="img/cuaderno.jpg" alt="Cuaderno con una foto y anotaciones con flechas" loading="lazy"></button></figure><figure><button class="z" data-full="img/n77.jpg"><img src="img/n77.jpg" alt="Cartel con una foto y una palabra repetida a mano" loading="lazy"></button></figure><figure><button class="z" data-full="img/rojo_dibujo.jpg"><img src="img/rojo_dibujo.jpg" alt="Dibujos y anotaciones en rojo y negro" loading="lazy"></button></figure></div>
+<h4 class="gl">Camiseta</h4>
+<div class="row"><figure><button class="z" data-full="img/n79.jpg"><img src="img/n79.jpg" alt="Camiseta desgastada con una letra escrita a boli azul, descentrada" loading="lazy"></button></figure><figure><button class="z" data-full="img/n64.jpg"><img src="img/n64.jpg" alt="Camiseta con texto a mano y líneas tachadas" loading="lazy"></button></figure><figure><button class="z" data-full="img/n63.jpg"><img src="img/n63.jpg" alt="Sudadera con texto a mano y caras dibujadas" loading="lazy"></button></figure></div>
+</section>
+
+<section id="videos" class="sec">
+<h2>Más vídeos de referencia</h2>
+<div class="vg"><div class="v" data-id="_v_2F0727jA"><div class="f"><img src="https://i.ytimg.com/vi/_v_2F0727jA/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir A Good Year x Horse Vision — YSL">▶</button></div><p>A Good Year x Horse Vision — YSL</p></div><div class="v" data-id="qltdURp0bPU"><div class="f"><img src="https://i.ytimg.com/vi/qltdURp0bPU/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir notinbed — without you">▶</button></div><p>notinbed — without you</p></div><div class="v" data-id="QO2L4EMBx-U"><div class="f"><img src="https://i.ytimg.com/vi/QO2L4EMBx-U/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir Unflirt — Meet You Again">▶</button></div><p>Unflirt — Meet You Again</p></div><div class="v" data-id="VZ9gaRpt-Ns"><div class="f"><img src="https://i.ytimg.com/vi/VZ9gaRpt-Ns/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir Yung Beef — STELL4RBLADE">▶</button></div><p>Yung Beef — STELL4RBLADE</p></div><div class="v" data-id="ySlKLUaQbgo"><div class="f"><img src="https://i.ytimg.com/vi/ySlKLUaQbgo/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir Wait In Line">▶</button></div><p>Wait In Line</p></div><div class="v" data-id="LxmcKF2elmE"><div class="f"><img src="https://i.ytimg.com/vi/LxmcKF2elmE/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir ">▶</button></div><p></p></div><div class="v" data-id="pXcjhVxmrew"><div class="f"><img src="https://i.ytimg.com/vi/pXcjhVxmrew/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir ">▶</button></div><p></p></div><div class="v" data-id="jdU16tnrt14"><div class="f"><img src="https://i.ytimg.com/vi/jdU16tnrt14/hqdefault.jpg" alt="" loading="lazy"><button class="p" aria-label="Reproducir Oklou — take me by the hand ft. Bladee">▶</button></div><p>Oklou — take me by the hand ft. Bladee</p></div></div>
+</section>
+</main>
+<footer><span>Paco Te Quiero</span><span>EP · febrero 2027</span></footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada"><button id="lbx" aria-label="Cerrar">Cerrar ✕</button><img id="lbi" alt=""><div class="ctl"><button id="lbp" aria-label="Anterior">←</button><button id="lbq" aria-label="Siguiente">→</button></div></div>
 <script>
-function fit(){document.querySelectorAll('.sl').forEach(function(e){e.firstElementChild.style.transform='scale('+(e.clientWidth/1920)+')'})}
-addEventListener('resize',fit);fit();
-document.querySelectorAll('.vids').forEach(function(s){
-  var g=s.querySelector('.vg');JSON.parse(s.dataset.v).forEach(function(v){
-    var w=document.createElement('div');w.className='v';var f=document.createElement('div');f.className='f';
-    if(v.t==='yt'){var im=document.createElement('img');im.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';im.alt='';f.appendChild(im);
-      var b=document.createElement('button');b.className='p';b.textContent='▶';b.setAttribute('aria-label','Reproducir '+(v.n||'vídeo'));f.appendChild(b);
-      f.onclick=function(){f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';f.onclick=null};}
-    else if(v.t==='vimeo'){f.innerHTML='<iframe src="https://player.vimeo.com/video/'+v.id+'" allow="autoplay; fullscreen" allowfullscreen></iframe>'}
-    else{f.innerHTML='<video src="'+v.id+'" controls playsinline preload="metadata"></video>'}
-    w.appendChild(f);if(v.n){var p=document.createElement('p');p.textContent=v.n;w.appendChild(p)}g.appendChild(w)})
-});
-</script>
-</body></html>
+document.querySelectorAll('.v').forEach(function(v){v.querySelector('.f').addEventListener('click',function(){var f=this;if(f.dataset.on)return;f.dataset.on=1;f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.dataset.id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="Vídeo"></iframe>'})});
+var zs=[].slice.call(document.querySelectorAll('.z')),lb=document.getElementById('lb'),li=document.getElementById('lbi'),cur=0,last=null;
+function show(){var z=zs[cur];li.src=z.dataset.full;li.alt=z.querySelector('img').alt}
+function open(i){last=document.activeElement;cur=i;show();lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbx').focus()}
+function close(){lb.classList.remove('open');document.body.style.overflow='';last&&last.focus()}
+function step(d){cur=(cur+d+zs.length)%zs.length;show()}
+zs.forEach(function(z,i){z.onclick=function(){open(i)}});
+document.getElementById('lbx').onclick=close;document.getElementById('lbp').onclick=function(){step(-1)};document.getElementById('lbq').onclick=function(){step(1)};
+lb.addEventListener('click',function(e){if(e.target===lb)close()});
+addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+var tx=null;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(tx===null)return;var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)step(d<0?1:-1);tx=null});
+</script></body></html>
