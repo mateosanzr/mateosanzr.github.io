@@ -1,7 +1,7 @@
 window.DATOS={
  "sitio": {
   "nombre": "mateo sanz román",
-  "lema": "dirección de fotografía, obra e instalación",
+  "lema": "",
   "ciudad": "barcelona",
   "correo": "sanzromanmateo@gmail.com",
   "instagram": "@mateosanzr",

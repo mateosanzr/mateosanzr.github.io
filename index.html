@@ -2413,7 +2413,7 @@ var pie=document.querySelector('footer span');if(pie&&S.lema)pie.textContent=S.l
   var c=[];if(S.ciudad)c.push(['ciudad',[e(S.ciudad)]]);if(S.correo)c.push(['correo',['<a href="mailto:'+e(S.correo)+'">'+e(S.correo)+'</a>']]);
   if(ig)c.push(['instagram',['<a href="https://instagram.com/'+e(ig)+'" target="_blank" rel="noopener">@'+e(ig)+'</a>']]);c.push(['web',['mateosanzr.com']]);
   h.innerHTML='<div class="fxh"><span>cv--'+new Date().getFullYear()+'</span><span>'+pad(CV.length)+' secciones · '+total+' entradas</span></div>'
-   +'<div class="cvh2"><div><div class="fxt"><span class="xrm">—</span><span class="xtt">'+e(S.nombre)+'</span><span class="xpa">'+e(S.lema||'')+'</span></div>'+(S.bio?'<p class="fxd">'+e(S.bio)+'</p>':'')+'</div>'
+   +'<div class="cvh2"><div><div class="fxt"><span class="xrm">—</span><span class="xtt">'+e(S.nombre)+'</span>'+(S.lema?'<span class="xpa">'+e(S.lema)+'</span>':'')+'</div>'+(S.bio?'<p class="fxd">'+e(S.bio)+'</p>':'')+'</div>'
    +lineasHTML('contacto',c)+'</div>'}
  var g=document.getElementById('cvg');if(!g)return;g.className='cvg cvp fx';
  g.innerHTML=CV.map(function(s,a){return '<section><div class="cvs"><span class="xrm">'+romC(a+1)+'</span><span>'+s[0]+'</span><span>['+pad(s[1].length)+']</span></div>'
