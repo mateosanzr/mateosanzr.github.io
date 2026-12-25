@@ -6,7 +6,7 @@ window.DATOS={
   "correo": "sanzromanmateo@gmail.com",
   "instagram": "@mateosanzr",
   "tiktok": "",
-  "bio": "Artista visual. Dirige y hace la fotografía de cine, videoclip y publicidad, y desarrolla instalaciones audiovisuales."
+  "bio": ""
  },
  "cv": [
   {
